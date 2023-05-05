@@ -13,4 +13,13 @@ Steps taken to release 4.2.0-beta on 2023-05-05.
 - `grunt clean`
 - `grunt release:beta`
   - While it's building... launch my 2FA app for logging into npm.
-  - Question: "Publish vexflow@beta to npm?" Answer: Y
+- Answer the Questions: 
+```
+? Publish vexflow@beta to npm? Yes
+? Please enter OTP for npm: xxxxxx (from my 2FA app)
+? Commit (Release VexFlow 4.2.0-beta.3)? Yes
+? Tag (4.2.0-beta.3)? Yes
+? Push? Yes
+? Create a pre-release on GitHub (4.2.0-beta.3)? Yes
+```
+- DONE!
