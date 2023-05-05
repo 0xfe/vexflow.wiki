@@ -10,3 +10,5 @@ Steps taken to release 4.2.0-beta on 2023-05-05.
   - Oops a warning popped up.
   - Upgrade node to most recent stable version.
 - `npm ci` again. Now it works!
+- `grunt clean`
+- `grunt release:beta`
