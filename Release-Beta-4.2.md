@@ -12,3 +12,4 @@ Steps taken to release 4.2.0-beta on 2023-05-05.
 - `npm ci` again. Now it works!
 - `grunt clean`
 - `grunt release:beta`
+  - While it's building... launch my 2FA app for logging into npm.
