@@ -1,6 +1,6 @@
 # 4.2.0 Beta
 
-Steps taken to release 4.2.0-beta on 2023-05-05.
+Steps taken to release 4.2.0-beta.3 on 2023-05-05.
 
 - Check that my local working copy is on the `master` branch. 
 - `git fetch upstream`
@@ -22,4 +22,4 @@ Steps taken to release 4.2.0-beta on 2023-05-05.
 ? Push? Yes
 ? Create a pre-release on GitHub (4.2.0-beta.3)? Yes
 ```
-- DONE!
+- DONE! See: https://www.npmjs.com/package/vexflow/v/4.2.0-beta.3
