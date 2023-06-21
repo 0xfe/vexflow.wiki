@@ -1,6 +1,6 @@
-# 4.2.0 Release
+# 4.2.1 Release
 
-Steps taken to release 4.2.0 on 2023-06-21.
+Steps taken to release 4.2.1 on 2023-06-21. (Originally, I attempt to release 4.2.0, but I run into a hiccup near the end, and need to release 4.2.1 instead).
 
 -   Check that my local working copy is a clean clone of [0xfe/vexflow](https://github.com/0xfe/vexflow):
 
@@ -160,3 +160,6 @@ Done.
 
 ```
 - DONE!
+
+- https://www.npmjs.com/package/vexflow/v/4.2.1
+- https://github.com/0xfe/vexflow/releases/tag/4.2.1
