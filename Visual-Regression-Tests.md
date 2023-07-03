@@ -55,7 +55,7 @@ For more information, please refer to https://github.com/0xfe/vexflow/pull/1268#
 
 ## How it Works
 
-The `npm run generate` command generates images from the current code-base. Files are named by their QUnit module and test name. The last-good-known-images are generated from the last released binaries and stored in `build/images/blessed`. The images from the current code are stored in `build/images/current`.
+The `npm run generate:current` command generates images from the current code-base. Files are named by their QUnit module and test name. The last-good-known-images are generated from the last released binaries and stored in `build/images/blessed`. The images from the current code are stored in `build/images/current`.
 
 The `npm run diff` command calculates the PHASH values to detect images that have changed significantly. These images are stored in `build/images/diff`. There also the files `results.txt` and `warnings.txt` with the complete results.
 
