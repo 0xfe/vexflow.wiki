@@ -10,7 +10,7 @@ This is a first step to achieve font independences. Several metrics have been tr
 
 ## Other Features
 
-- [Improved handling of music fonts and text fonts](fix: extra space before seconds with modifiers #1580).
+- fix: extra space before seconds with modifiers #1580.
 
 ## Breaking Changes
 
