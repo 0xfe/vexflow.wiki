@@ -205,7 +205,7 @@ function dotted(staveNote, noteIndex = -1) {
 
 Notice that in the above example, even though we set the note names and durations correctly, we explicitly request the rendering of accidentals and dots.
 
-This allows us to decouple rendering logic and notational semantics. For example, you would not want to render the `#` accidental on `F#` when the key signature already includes it (e.g. key of `G`).
+This allows us to decouple rendering logic and notational semantics. For example, you would not want to render the `#` accidental on `F#` when the key signature already includes it (e.g. key of `G`). You can use [`Accidental.applyAccidentals`](https://0xfe.github.io/vexflow/api/classes/Accidental.html#applyAccidentals) to add them automatically.
 
 Also notice that we use `Formatter.FormatAndDraw(...)`, which is a helper function that takes care of all the plumbing related to displaying a sequence of notes.
 
