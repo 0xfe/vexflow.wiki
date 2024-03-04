@@ -24,7 +24,7 @@ The best place to start is the [VexFlow Tutorial](https://github.com/0xfe/vexflo
 
 #### Can I build mobile apps with VexFlow?
 
-Yes, and there are a number of VexFlow-based mobile apps already out there. These apps typically use frameworks like [PhoneGap](phonegap.com) to build HTML5 applications on phones and tablets.
+Yes, and there are a number of VexFlow-based mobile apps already out there. These apps typically used frameworks like PhoneGap (discontinued), and now Flutter, Ionic, Kotlin, or others to build HTML5 applications on phones and tablets.
 
 ### Formatting
 
