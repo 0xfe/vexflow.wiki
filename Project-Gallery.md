@@ -6,3 +6,4 @@ Here is a list of projects that use VexFlow:
 - https://utheory.com/
 - https://github.com/rvilarl/pianoplay
 - https://www.truechops.com/
+- https://github.com/TeemuKoivisto/midi-note-trainer
