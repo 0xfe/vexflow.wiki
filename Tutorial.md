@@ -15,7 +15,7 @@ Add [some boilerplate](https://github.com/0xfe/vexflow/wiki/Understanding-Render
 ```javascript
 const { Renderer, Stave } = Vex.Flow;
 
-// Create an SVG renderer and attach it to the DIV element named "boo".
+// Create an SVG renderer and attach it to the DIV element named "output".
 const div = document.getElementById("output");
 const renderer = new Renderer(div, Renderer.Backends.SVG);
 
