@@ -13,7 +13,7 @@ Let's start with a quick example. Below, we have an HTML DIV element with the fo
 Add [some boilerplate](https://github.com/0xfe/vexflow/wiki/Understanding-Renderer-&-Context) to create and size an SVG and get a drawing `context`:
 
 ```javascript
-const { Renderer, Stave } = Vex.Flow;
+const { Renderer, Stave, StaveNote, Voice, Formatter } = Vex.Flow;
 
 // Create an SVG renderer and attach it to the DIV element named "output".
 const div = document.getElementById("output");
