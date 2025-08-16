@@ -79,7 +79,7 @@ const notes = [
 ];
 
 // Create a voice in 4/4 and add above notes
-const voice = new Voice({ num_beats: 4, beat_value: 4 });
+const voice = new Voice({ numBeats: 4, beatValue: 4 });
 voice.addTickables(notes);
 
 // Format and justify the notes to 400 pixels.
@@ -125,12 +125,12 @@ const notes2 = [
 // Create a voice in 4/4 and add above notes
 const voices = [
     new Voice({
-        num_beats: 4,
-        beat_value: 4,
+        numBeats: 4,
+        beatValue: 4,
     }).addTickables(notes),
     new Voice({
-        num_beats: 4,
-        beat_value: 4,
+        numBeats: 4,
+        beatValue: 4,
     }).addTickables(notes2),
 ];
 
