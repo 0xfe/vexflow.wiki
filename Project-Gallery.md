@@ -9,3 +9,4 @@ Here is a list of projects that use VexFlow:
 - https://github.com/TeemuKoivisto/midi-note-trainer
 - https://jazzln.vercel.app
 - https://flow.playgen.gg/
+- https://guita.io
