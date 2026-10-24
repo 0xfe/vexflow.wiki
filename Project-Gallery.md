@@ -11,3 +11,4 @@ Here is a list of projects that use VexFlow:
 - https://flow.playgen.gg/
 - https://guita.io
 - https://midi-chord-identifier.backwater.systems/
+- https://klaviero.com/
